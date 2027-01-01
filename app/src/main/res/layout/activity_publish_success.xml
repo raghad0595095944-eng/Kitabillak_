@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F8FAFC"
+    android:gravity="center"
+    android:layoutDirection="rtl"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+  <TextView
+      android:layout_width="76dp"
+      android:layout_height="76dp"
+      android:background="@drawable/bg_btn_primary"
+      android:backgroundTint="#10B981"
+      android:gravity="center"
+      android:text="✓"
+      android:textColor="#FFFFFF"
+      android:textSize="34sp"
+      android:textStyle="bold" />
+
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="18dp"
+      android:text="تم نشر كتابك بنجاح!"
+      android:textColor="#0F172A"
+      android:textSize="22sp"
+      android:textStyle="bold" />
+
+  <TextView
+      android:id="@+id/tvPublishedBookSub"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="6dp"
+      android:gravity="center"
+      android:text="كتابك متاح الآن لطلبة كليتك."
+      android:textColor="#64748B"
+      android:textSize="13sp" />
+
+  <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="28dp"
+      android:background="@drawable/bg_login_card"
+      android:elevation="2dp"
+      android:gravity="center"
+      android:orientation="vertical"
+      android:padding="24dp">
+
+    <TextView
+        android:layout_width="54dp"
+        android:layout_height="54dp"
+        android:background="@drawable/bg_btn_primary"
+        android:gravity="center"
+        android:text="🚀"
+        android:textSize="22sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="14dp"
+        android:text="ضاعف فرص تبادلك!"
+        android:textColor="#0F172A"
+        android:textSize="17sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:text="اجعل كتابك يظهر في أول نتائج البحث طوال الفصل."
+        android:textColor="#64748B"
+        android:textSize="12sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/bg_tag_light"
+        android:paddingHorizontal="16dp"
+        android:paddingVertical="7dp"
+        android:text="$  فقط بـ 5 شواكل / الفصل الدراسي"
+        android:textColor="#0284C7"
+        android:textSize="12sp"
+        android:textStyle="bold" />
+  </LinearLayout>
+
+  <TextView
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="24dp"
+      android:text="هل تريد ترقية ظهور الكتاب؟ (اختياري)"
+      android:textColor="#64748B"
+      android:textSize="12sp" />
+
+  <androidx.appcompat.widget.AppCompatButton
+      android:id="@+id/btnPromoteNow"
+      android:layout_width="match_parent"
+      android:layout_height="52dp"
+      android:layout_marginTop="12dp"
+      android:background="@drawable/bg_btn_primary"
+      android:text="🚀  ترقية الآن بـ 5 شواكل"
+      android:textColor="#FFFFFF"
+      android:textSize="15sp"
+      android:textStyle="bold" />
+
+  <TextView
+      android:id="@+id/btnBackHome"
+      android:layout_width="wrap_content"
+      android:layout_height="wrap_content"
+      android:layout_marginTop="16dp"
+      android:padding="8dp"
+      android:text="لا شكراً، العودة للرئيسية ←"
+      android:textColor="#475569"
+      android:textSize="13sp"
+      android:textStyle="bold" />
+</LinearLayout>
